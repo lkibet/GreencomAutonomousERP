@@ -1,0 +1,14 @@
+# Windows SSPI authenticates BC calls under the account running this process.
+fastapi>=0.115,<1
+uvicorn
+requests
+requests-negotiate-sspi
+openai>=1,<3
+python-dotenv
+pydantic>=2,<3
+# Keep negotiated prices and quantities as decimal JSON numbers through the AL BLOB bridge.
+simplejson>=3.19,<4
+# Supplier quotations arrive as multipart PDF and Excel documents.
+pypdf
+openpyxl
+python-multipart
